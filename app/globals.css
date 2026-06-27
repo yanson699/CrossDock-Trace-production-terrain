@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: light; }
+* { box-sizing: border-box; }
+html { background: #f5f7fa; }
+body { margin: 0; color: #151b27; background: #f5f7fa; font-family: Arial, Helvetica, sans-serif; }
+button, input, select, textarea { font: inherit; }
+button { cursor: pointer; }
+a, button { -webkit-tap-highlight-color: transparent; touch-action: manipulation; }
+::selection { background: #ffedd2; color: #151b27; }
+
+@media (max-width: 640px) {
+  input, select, textarea { font-size: 16px !important; }
+  body { overscroll-behavior-y: contain; }
+}
